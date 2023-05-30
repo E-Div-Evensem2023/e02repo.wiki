@@ -1,3 +1,3 @@
 ## Welcome to Group E2 Respository
-## SEMI AUTOMATIC CARDSHEET CUTTING MACHINE
+## Pattern Drawing Machine
 ## MENTOR : Prof.B.G.Koujalagi
